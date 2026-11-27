@@ -1,3 +1,5 @@
+> **Archived Nov 2026.** No longer maintained. Unarchive in GitHub if needed.
+
 
 
 # About
